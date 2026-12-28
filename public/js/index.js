@@ -1,11 +1,10 @@
 
 let welcome = prompt("welcome to the bank choose between => 1/sign in ; 2/log in ; 3/change the password; 4/exit ")
 
-let usernames = []
-let passwords = []
-let emails = []
-let ages = []
-
+let usernames = [""]
+let passwords = [""]
+let emails = [""]
+let ages = [""]
 
 
 let username  
@@ -16,6 +15,9 @@ let age
 let loggeduser
 let loggedmail
 let loggedpass
+let changepass
+
+
 
 if (welcome == 1  ) {
 
@@ -97,18 +99,29 @@ while (true) {
     }
 }
     
-
+alert("welcome to the bank")
 
 } else if (welcome == 3) {
 
+changepass = prompt("enter your email to change your password")
 
-    
-} else if (welcome == 4) {
+while (true) {
+    if (emails.includes(loggedmail)) {
+        
+        changer = prompt("enter the new password")
+        passwords.splice(1,0,changer)
+        break;
+    } else {
+        loggedmail= prompt("unexisted email try again")
+    }
+}
+
+} 
+else if (welcome == 4) {
 alert("welcome anytime!")
 } else {
     while (!welcome || welcome > 5) {
-        welcome = prompt("please select a valid ansewers by numbers only")
-        
+        welcome = prompt("please select a valid ansewers by numbers only")       
     }
     
 }
