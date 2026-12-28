@@ -28,7 +28,7 @@ while (true) {
         break;
     }
 
-    alert("Invalid name! Try again(no special characters or numbers should be included & the first letter after every space or in the start should be capitilized)");
+    alert("Invalid name Try again(no special characters or numbers should be included & the first letter after every space or in the start should be capitilized)");
 }
 
 email = prompt("enter your email")
