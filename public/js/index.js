@@ -17,7 +17,8 @@ let loggedmail
 let loggedpass
 let changepass
 let balance = 10000
-
+let withdraw
+let deposit
 
 if (welcome == 1  ) {
 
@@ -115,6 +116,16 @@ withdraw = prompt("how much you wanna withdraw?")
 
 }else if (bank == 3){
     
+deposit = prompt("how much you wanna deposit?")
+
+while (deposit > 1000) {
+if (deposit > 1000) {
+    alert("you cant deposit more than 1000 dh")
+}else {
+    balance = balance + deposit
+}
+}
+
 }else if (bank == 4){
     
 }else if (bank == 5){
