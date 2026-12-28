@@ -16,7 +16,7 @@ let loggeduser
 let loggedmail
 let loggedpass
 let changepass
-
+let balance = 10000
 
 
 if (welcome == 1  ) {
@@ -99,7 +99,31 @@ while (true) {
     }
 }
     
-alert("welcome to the bank")
+alert("welcome to the bank your balance is " + balance )
+bank = prompt("select an option => 1/logout ; 2/withdraw money ; 3/deposit money ; 4/take a loan ; 5/invest ; 6/history")
+
+if (bank == 1) {
+    alert("you've loged out")
+    welcome = prompt("welcome to the bank choose between => 1/sign in ; 2/log in ; 3/change the password; 4/exit ")
+
+}else if (bank == 2){
+withdraw = prompt("how much you wanna withdraw?")
+
+    balance = balance - withdraw
+
+    alert("your balnce now is " + balance + "youve withdrawed: " + withdraw)
+
+}else if (bank == 3){
+    
+}else if (bank == 4){
+    
+}else if (bank == 5){
+    
+}else if (bank == 6){
+    
+} else {
+    alert("choose an option (numbers on the screen only)")
+}
 
 } else if (welcome == 3) {
 
