@@ -13,6 +13,9 @@ let password
 let checkpass  
 let email  
 let age 
+let loggeduser
+let loggedmail
+let loggedpass
 
 if (welcome == 1  ) {
 
@@ -74,10 +77,34 @@ if (checkpass !== null ) {
 
 } else if (welcome == 2 ) {
 
+    loggedmail = prompt("enter your email")
+  
+while (true) {
+    if (emails.includes(loggedmail)) {
+        break;
+    } else {
+        loggedmail= prompt("unexisted email try again")
+    }
+}
+
+loggedpass = prompt("enter your password")
+
+while (true) {
+    if (passwords.includes(loggedpass)) {
+        break;
+    } else {
+        loggedpass= prompt("unexisted password try again")
+    }
+}
+    
+
+
 } else if (welcome == 3) {
 
-} else if (welcome == 4) {
 
+    
+} else if (welcome == 4) {
+alert("welcome anytime!")
 } else {
     while (!welcome || welcome > 5) {
         welcome = prompt("please select a valid ansewers by numbers only")
